@@ -1,4 +1,4 @@
-# ~* noted *~
+# \~* noted *\~
 
 interactive demo of a note-taking app - front end only
 
