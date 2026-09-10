@@ -1,0 +1,170 @@
+/***
+* Allison R.
+* styles.css
+***/
+
+
+/*** BODY / CONTAINERS / BACKGROUND  ***/
+#bgCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.9;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+body {
+    font-family: monospace;
+    color: #1B1B1A;
+    background-color: #F7F5E8;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+    background-color: #DFA59B;
+    margin: 68px auto;
+
+    text-align: left;
+}
+
+/* > * means: select every direct child inside the class .container */
+/* .container is the parent element
+* > is the direct child selector (one level down)
+* * = any/all
+ */
+.container > * {
+    margin: 22px 0; /* top & bottom, left & right */
+}
+
+.container > *:last-child {
+    margin-bottom: 22px;
+}
+
+#outputArea {
+   /* border: none;
+    background-color: transparent;*/
+    background-color: #A5AFA4;
+}
+
+
+
+/*** INPUT ***/
+textarea {
+    font-family: monospace;
+    color: #1B1B1A;
+    background-color: transparent;
+    border: solid 1px;
+    border-radius: 4px;
+    padding: 8px;
+    resize: none;
+
+    width: 100%;
+    box-sizing: border-box;
+}
+
+textarea:hover {
+    border: solid 1.5px;
+}
+
+
+
+/*** BUTTONS ***/
+.mainBtn {
+    font-family: monospace;
+    color: #1B1B1A;
+    background-color: transparent;
+    border: solid 1px;
+    border-radius: 4px;
+    padding: 6px 12px;
+    margin: 16px;
+}
+
+.mainBtn:hover {
+    background-color: #D9E9E666;
+    font-weight: bold;
+    border: solid 1.5px;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+}
+
+.button-row button {
+    width: 100%;
+    margin: 0;
+}
+
+.delete {
+    border: none;
+    background-color: transparent;
+
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+
+/*** OUTPUT ***/
+#outputArea {
+    margin: 68px auto;
+}
+
+.note {
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 12px;
+    padding-right: 50px;
+
+    position: relative;
+}
+
+#outputArea, .divider {
+    display: none;
+}
+
+
+/*** HEADERS / LABELS / DIVIDERS ***/
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.divider {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-top: 0.888px solid #1B1B1A;
+    /*margin: 34px 0 34px 0; /* top right bottom left */
+}
+
+
+
+/*** BREAKPOINT ***/
+@media (max-width: 700px) {
+    .button-row {
+        flex-direction: column;
+    }
+    .container {
+        margin: 34px auto;
+    }
+
+    #outputArea {
+        margin: 34px auto;
+    }
+}
