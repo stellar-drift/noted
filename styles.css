@@ -42,25 +42,44 @@ body {
     text-align: left;
 }
 
+.note-content {
+    overflow-wrap: break-word;
+    white-space: normal;
+    padding-right: 42px;
+}
+
 /* > * means: select every direct child inside the class .container */
 /* .container is the parent element
 * > is the direct child selector (one level down)
 * * = any/all
  */
 .container > * {
-    margin: 22px 0; /* top & bottom, left & right */
+    margin: 22px 0; /* top & bottom */
 }
 
 .container > *:last-child {
     margin-bottom: 22px;
 }
 
+
+.output-wrapper {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.output-controls {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 4px;
+}
+
 #outputArea {
    /* border: none;
     background-color: transparent;*/
     background-color: #A5AFA4;
+    margin-top: 0;
 }
-
 
 
 /*** INPUT ***/
@@ -119,23 +138,42 @@ textarea:hover {
     right: 12px;
 }
 
+.done {
+    border: none;
+    background-color: transparent;
 
-/*** OUTPUT ***/
-#outputArea {
-    margin: 68px auto;
+    position: absolute;
+    top: 12px;
+    right: 36px;
 }
 
-.note {
+#clearAll {
+    display: none;
+    margin-left: auto;
+    margin-bottom: 8px;
+    margin-right: 18px;
+    
+    border: none;
+    background-color: transparent;
+}
+
+
+/*** OUTPUT ***/
+.noteElement {
     border: 1px solid black;
     border-radius: 4px;
     padding: 12px;
     padding-right: 50px;
-
     position: relative;
 }
 
 #outputArea, .divider {
     display: none;
+}
+
+.is-done {
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
 }
 
 
@@ -150,6 +188,7 @@ label {
     max-width: 400px;
     border: none;
     border-top: 0.888px solid #1B1B1A;
+    margin: 42px auto;
     /*margin: 34px 0 34px 0; /* top right bottom left */
 }
 
