@@ -2,7 +2,7 @@
 
 interactive demo of a note-taking app - front end only
 
-v2 features use of local storage for persistent notes 
+current v2 features use of local storage for persistent notes 
 
 
 ## demo:
