@@ -14,7 +14,7 @@ $(document).ready(function () {
     function displayNote(note) {   
         var noteElement = $(`<div class="noteElement">
             <span class="note-content"></span>
-            <button class="done"><b>[done]</b></button>
+            <button class="done">[done]</button>
             <button class="delete">[x]</button>
             </div>`);       // create and capture a note element, include space for text and a delete button
             
