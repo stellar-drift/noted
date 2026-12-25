@@ -132,19 +132,27 @@ textarea:hover {
 .delete {
     border: none;
     background-color: transparent;
-
+    color: inherit;
     position: absolute;
     top: 12px;
     right: 12px;
 }
 
+.delete:hover {
+    font-weight: bold;
+}
+
 .done {
     border: none;
     background-color: transparent;
-
+    color: inherit;
     position: absolute;
     top: 12px;
     right: 36px;
+}
+
+.done:hover {
+    font-weight: bold;
 }
 
 #clearAll {
@@ -152,9 +160,13 @@ textarea:hover {
     margin-left: auto;
     margin-bottom: 8px;
     margin-right: 18px;
-    
+    color: inherit;
     border: none;
     background-color: transparent;
+}
+
+#clearAll:hover {
+    font-weight: bold;
 }
 
 
