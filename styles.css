@@ -200,10 +200,12 @@ label {
         flex-direction: column;
     }
     .container {
+        width: 80%;
         margin: 34px auto;
     }
 
     #outputArea {
-        margin: 34px auto;
+        width: 80%;
+        margin: 0 auto;
     }
 }
